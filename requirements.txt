@@ -1,0 +1,11 @@
+streamlit>=1.35
+plotly>=5.20
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+mlxtend>=0.23
+pytest>=8.0
+ipykernel>=6.29
+notebook>=7.0
